@@ -1,1 +1,11 @@
-
+{
+  "name": "Patang Panga",
+  "short_name": "Patang Panga",
+  "description": "A kite-fighting arcade game for phone and desktop.",
+  "start_url": "./patang-panga.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#1d1022",
+  "theme_color": "#1d1022"
+}
